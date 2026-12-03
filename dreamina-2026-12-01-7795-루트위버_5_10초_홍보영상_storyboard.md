@@ -1,4 +1,4 @@
-# 루트위버_5_10초_홍보영상 Storyboard
+# 루트위버_5_10초_홍보영상 Storyboard with [작업 기록]
 
 [Service Identity]
 
@@ -58,6 +58,8 @@
 
 - Output: scene_1_interior_night.mp4, Duration 4s
 
+- 오디오 생성: Veem AI
+
 ### Scene 3 ｜ 성수동 맞춤 동선 지도 UI ｜ Digital UI
 **소재 출처**: 첨부 PDF의 Scene 03 기획, 생성된 성수동 지도 UI 기준 이미지.
 **사용 도구**: 텍스트 생성—ChatGPT로 핵심 효용 자막 정리; 이미지 생성—Dreamina 4.7 지도 이미지 생성 완료; 영상 생성—Dreamina Seedance 2.5 예정; 오디오 생성—첨부 기록상 ElevenLabs VO 및 Suno AI BGM, 현재 음원 파일 미제공.
@@ -75,6 +77,7 @@
 
 - Output: scene_3_birds_eye_view.mp4, Duration 4s
 
+- 오디오 생성: Veem AI
 
 ### Scene 5 ｜ 루트위버 엔드카드 ｜ Graphic
 **소재 출처**: 첨부 PDF의 Scene 05 기획, 생성된 루트위버 엔드카드·서비스 그래픽 소재.
@@ -93,23 +96,25 @@
 **오디오 출처 유의사항**: 첨부 PDF에는 ElevenLabs VO 및 Suno AI BGM 생성 기록과 파일명이 적혀 있으나 실제 음원 파일은 첨부되지 않았다. 본 문서에서는 해당 도구를 첨부 기록상의 기존 사용 도구로만 표시하며, 이번 과정에서 새 오디오를 생성했다고 주장하지 않는다.
 **씬별 도구 상태**: Dreamina 이미지 생성은 기준 이미지 제작에 사용 완료. 영상 생성은 다음 단계에서 진행 예정. 텍스트는 대본·자막 구성용으로 정리했다. 별도 오디오 생성 도구는 현재 직접 실행할 수 없으며, 기존 음원이 필요하면 실제 파일을 제공해야 한다.
 
+- 오디오 생성: Veem AI
 
 [작업 기록]
 
 1. 의도한 결과가 나오지 않은 씬의 수정 전후 프롬프트
+ - change black hair -> brown hair. a character for foreigners.
 
-2. 수정 후 결과, 무엇을 왜 변경했는지
+2. 수정 후 결과, 무엇을 왜 변경했는지: change black hair -> brown hair.
 
-3. 완성한 영상의 파일명, 길이, 해상도
+   
+4. 완성한 영상의 파일명, 길이, 해상도
 
-[최종 영상 파일 정보]
-파일명: _.mp4
-길이: 초
+[최종 영상 파일 정보] 2 files (plus 1 for Bonus)
+파일명: Final_routeweaver_movie_9s_16_9_.mp4
+길이: 9초
 해상도: 1280x720
-프레임레이트:  fps
 
-5. 씬마다 입력 프롬프트 원문과 출력 결과 요약을 기록
-6. 완성한 프롬프트 가운데 3건 이상에 카테고리를 함께 표시(카테고리: 이미지 생성, 영상 생성, 오디오 생성): 
+5. 씬마다 입력 프롬프트 원문과 출력 결과 요약을 기록 (up)
+6. 완성한 프롬프트 가운데 3건 이상에 카테고리를 함께 표시(카테고리: 이미지 생성, 영상 생성, 오디오 생성): (up) 
 
 [작업 기록]
 
@@ -118,4 +123,4 @@
 
 2026_12_3_ 9:00 영상 생성—Dreamina Seedance 2.5 예정 -> model:gemini-omni-1.2-flash / 720p  - scene_1_interior_night.mp4, scene_3_birds_eye_view.mp4,scene_4_last_scene.mp4
 
-
+2026_12_3_ 10:00 Combine scene_1, scene_2, scene_3. Veem AI (like Capcom)
