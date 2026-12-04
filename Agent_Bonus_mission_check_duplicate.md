@@ -47,7 +47,7 @@
 
 ---
 **workflow_duplication_check**
-![workflow_duplication_check](./images/workflow_duplication_check.png)
+![workflow_duplication_check](./images/Agent_bonus_workflow_duplication_check.png)
 
 ## 4. 서비스 무료 한도 기준 월간 처리 가능 횟수 산정
 
