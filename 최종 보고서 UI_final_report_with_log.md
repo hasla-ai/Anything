@@ -144,113 +144,103 @@
 
 ## LOG
 
-1. Log: 
-2026_12_3_ 10:47
+**2026_12_3_ 10:47** 
+**Model:** gemini automatic mode for image, 16:9
 
-Model: gemini automatic mode for image, 16:9
-
-Input Prompt: 
+**Input Prompt:** 
   [AI 기반 UI/UX 디자인 시안 제작] 서비스의 핵심 기능을 시각적으로 표현한 모바일 또는 웹 UI 디자인 이미지UI 디자인 이미지(3장 이상). 메인 페이지, 목록 페이지, 상세 페이지 등 화면 역할이 구분되는 구성. 이미지 내 텍스트 깨짐이 수정된 상태. 파일 형식: PNG 또는 JPG. 을 포함한 AI 기반 UI/UX 디자인 시안 패키지를 완성한다.[Service Identity] 서비스 이름: 루트위버 (RouteWeaver) 한 줄 소개: 여행지 추천 웹 서비스. - 수많은 검색 결과와 리뷰의 홍수 속에서 길을 잃은 여행자에게, 사용자의 현재 감정·동행자·예산·선호 템포를 분석해 ‘하나의 서사가 있는 완벽한 맞춤 동선(결정의 해방)’을 5초 만에 엮어주는(Weave) 초개인화 AI 트래블 컨시어지 웹 서비스.
 데스크탑(16:9)의 일반적인 화면 비율을 준수.
 
-Output: 메인 페이지, 목록 페이지, 상세 페이지 all in one images.
- (insert_1) Input Prompt: Best. Tour is 3 steps. as you say, in your image, I need 메인 페이지, 목록 페이지, 상세 페이지. first, I need 메인 페이지.
+**Output:** 메인 페이지, 목록 페이지, 상세 페이지 all in one images.
 
-Output: 메인 페이지. But 이미지 내 텍스트 깨짐.
+**(insert_1) Input Prompt:** Best. Tour is 3 steps. as you say, in your image, I need 메인 페이지, 목록 페이지, 상세 페이지. first, I need 메인 페이지.
 
-(insert_2) Input Prompt: 2nd draft is good. but I need 이미지 내 텍스트 깨짐이 수정된 상태.
+**Output:** 메인 페이지. But 이미지 내 텍스트 깨짐.
 
-Output: 이미지 내 텍스트 깨짐이 수정X 
+**(insert_2) Input Prompt:** 2nd draft is good. but I need 이미지 내 텍스트 깨짐이 수정된 상태.
 
-(insert_3) Input Prompt: AI가 생성한 이미지 속 뭉개진 글자나 부자연스러운 요소를 수정한다. 필요시 인페인팅, 아웃페인팅, 업스케일링 등의 기능을 활용.
+**Output:** 이미지 내 텍스트 깨짐이 수정X 
+
+**(insert_3) Input Prompt:** AI가 생성한 이미지 속 뭉개진 글자나 부자연스러운 요소를 수정한다. 필요시 인페인팅, 아웃페인팅, 업스케일링 등의 기능을 활용.
  
-Output: 이미지 내 텍스트 깨짐이 수정X 
+**Output:** 이미지 내 텍스트 깨짐이 수정X 
 
-Action: Model Change.
+**User Action:** Model Change.
 
 
-2026-12-03 10:55
+**2026-12-03 10:55**
 
-Model: got-image-2
+**Model:** got-image-2
 
-Input Prompt: 
+**Input Prompt:** 
   [AI 기반 UI/UX 디자인 시안 제작] 서비스의 핵심 기능을 시각적으로 표현한 모바일 또는 웹 UI 디자인 이미지UI 디자인 이미지(3장 이상). 메인 페이지, 목록 페이지, 상세 페이지 등 화면 역할이 구분되는 구성. 이미지 내 텍스트 깨짐이 수정된 상태. 파일 형식: PNG 또는 JPG. 을 포함한 AI 기반 UI/UX 디자인 시안 패키지를 완성한다.[Service Identity] 서비스 이름: 루트위버 (RouteWeaver) 한 줄 소개: 여행지 추천 웹 서비스. - 수많은 검색 결과와 리뷰의 홍수 속에서 길을 잃은 여행자에게, 사용자의 현재 감정·동행자·예산·선호 템포를 분석해 ‘하나의 서사가 있는 완벽한 맞춤 동선(결정의 해방)’을 5초 만에 엮어주는(Weave) 초개인화 AI 트래블 컨시어지 웹 서비스.
 데스크탑(16:9)의 일반적인 화면 비율을 준수. I need 메인 페이지, 목록 페이지, 상세 페이지. first, I need 메인 페이지.
 
-Output: gpt-image-2 / 1024X1024-medium / 17667 tokens @ Codyssey AI Platform., 이미지 내 텍스트 깨짐이 수정된 상태 O.
+**Output:** gpt-image-2 / 1024X1024-medium / 17667 tokens @ Codyssey AI Platform., 이미지 내 텍스트 깨짐이 수정된 상태 O.
 
-Po(Purchase Order (발주서)): UI_Practice_RouteWeaver_mainpage_final.png
+**Po(Purchase Order (발주서)):** UI_Practice_RouteWeaver_mainpage_final.png
 
-2026-12-04 07:17
+**2026-12-04 07:17**
 
-Model: got-image-2
+**Model:** got-image-2
 
-Input Prompt: 
+**Input Prompt: **
   [AI 기반 UI/UX 디자인 시안 제작] 서비스의 핵심 기능을 시각적으로 표현한 모바일 또는 웹 UI 디자인 이미지UI 디자인 이미지(3장 이상). 메인 페이지, 목록 페이지, 상세 페이지 등 화면 역할이 구분되는 구성. 이미지 내 텍스트 깨짐이 수정된 상태. 파일 형식: PNG 또는 JPG. 을 포함한 AI 기반 UI/UX 디자인 시안 패키지를 완성한다.[Service Identity] 서비스 이름: 루트위버 (RouteWeaver) 한 줄 소개: 여행지 추천 웹 서비스. - 수많은 검색 결과와 리뷰의 홍수 속에서 길을 잃은 여행자에게, 사용자의 현재 감정·동행자·예산·선호 템포를 분석해 ‘하나의 서사가 있는 완벽한 맞춤 동선(결정의 해방)’을 5초 만에 엮어주는(Weave) 초개인화 AI 트래블 컨시어지 웹 서비스.
-데스크탑(16:9)의 일반적인 화면 비율을 준수. I need 메인 페이지, 목록 페이지, 상세 페이지. first, I need 목록 페이지.
+데스크탑(16:9)의 일반적인 화면 비율을 준수. I need 메인 페이지, 목록 페이지, 상세 페이지. first, I need 목록 페이지. Output: gpt-image-2 / 1024X1024-medium / 17667 tokens @ Codyssey AI Platform., 이미지 내 텍스트 깨짐이 수정된 상태 O. But, I got this but main design palate changed(->purple one). I want wasabi or emerald colors with all white ground. Need to work again.
 
-Output: gpt-image-2 / 1024X1024-medium / 17667 tokens @ Codyssey AI Platform., 이미지 내 텍스트 깨짐이 수정된 상태 O.
+**For Po(Purchase Order (발주서)):** UI_Practice_RouteWeaver_listpage_purple.png
 
-But, I got this but main design palate changed(->purple one). I want wasabi or emerald colors with all white ground. Need to work again.
-
-
-For Po(Purchase Order (발주서)): UI_Practice_RouteWeaver_listpage_purple.png
-
-(Insert1) Input Prompt:  
+**(Insert1) Input Prompt:**  
 
 “ [AI 기반 UI/UX 디자인 시안 제작] 서비스의 핵심 기능을 시각적으로 표현한 모바일 또는 웹 UI 디자인 이미지UI 디자인 이미지(3장 이상). 메인 페이지, 목록 페이지, 상세 페이지 등 화면 역할이 구분되는 구성. 이미지 내 텍스트 깨짐이 수정된 상태. 파일 형식: PNG 또는 JPG. 을 포함한 AI 기반 UI/UX 디자인 시안 패키지를 완성한다.[Service Identity] 서비스 이름: 루트위버 (RouteWeaver) 한 줄 소개: 여행지 추천 웹 서비스. - 수많은 검색 결과와 리뷰의 홍수 속에서 길을 잃은 여행자에게, 사용자의 현재 감정·동행자·예산·선호 템포를 분석해 ‘하나의 서사가 있는 완벽한 맞춤 동선(결정의 해방)’을 5초 만에 엮어주는(Weave) 초개인화 AI 트래블 컨시어지 웹 서비스.
 데스크탑(16:9)의 일반적인 화면 비율을 준수. I need 메인 페이지, 목록 페이지, 상세 페이지. first, I need 목록 페이지. Output: gpt-image-2 / 1024X1024-medium / 17667 tokens @ Codyssey AI Platform., 이미지 내 텍스트 깨짐이 수정된 상태 O. But, I got this but main design palate changed(->purple one). I want wasabi or emerald colors with all white ground. Need to work again.”
 
-Output: gpt-image-2 / 1024X1024-medium / 17667 tokens @ Codyssey AI Platform., 이미지 내 텍스트 깨짐이 수정된 상태 O.
+**Output:** gpt-image-2 / 1024X1024-medium / 17667 tokens @ Codyssey AI Platform., 이미지 내 텍스트 깨짐이 수정된 상태 O.
 
-For Po(Purchase Order (발주서)): UI_Practice_RouteWeaver_listpage_emerald.png
+**For Po(Purchase Order (발주서)):** UI_Practice_RouteWeaver_listpage_emerald.png
 
 
-2026-12-04 07:26
+**2026-12-04 07:26**
 
-Model: got-image-2
+**Model:** got-image-2
 
-Input Prompt:  
+**Input Prompt:**
 “ [AI 기반 UI/UX 디자인 시안 제작] 서비스의 핵심 기능을 시각적으로 표현한 모바일 또는 웹 UI 디자인 이미지UI 디자인 이미지(3장 이상). 메인 페이지, 목록 페이지, 상세 페이지 등 화면 역할이 구분되는 구성. 이미지 내 텍스트 깨짐이 수정된 상태. 파일 형식: PNG 또는 JPG. 을 포함한 AI 기반 UI/UX 디자인 시안 패키지를 완성한다.[Service Identity] 서비스 이름: 루트위버 (RouteWeaver) 한 줄 소개: 여행지 추천 웹 서비스. - 수많은 검색 결과와 리뷰의 홍수 속에서 길을 잃은 여행자에게, 사용자의 현재 감정·동행자·예산·선호 템포를 분석해 ‘하나의 서사가 있는 완벽한 맞춤 동선(결정의 해방)’을 5초 만에 엮어주는(Weave) 초개인화 AI 트래블 컨시어지 웹 서비스.
 데스크탑(16:9)의 일반적인 화면 비율을 준수. I need 메인 페이지, 목록 페이지, 상세 페이지. first, I need 목록 페이지. Output: gpt-image-2 / 1024X1024-medium / 17667 tokens @ Codyssey AI Platform., 이미지 내 텍스트 깨짐이 수정된 상태 O. But, I got this but main design palate changed(->purple one). I want wasabi or emerald colors with all white ground. Need to work again.”
 
-Output: gpt-image-2 / 1024X1024-medium / 17667 tokens @ Codyssey AI Platform., 이미지 내 텍스트 깨짐이 수정된 상태 O.
+**Output:** gpt-image-2 / 1024X1024-medium / 17667 tokens @ Codyssey AI Platform., 이미지 내 텍스트 깨짐이 수정된 상태 O.
 
-For Po(Purchase Order (발주서)): UI_Practice_RouteWeaver_detailpage_emerald.png
+**For Po(Purchase Order (발주서)):** UI_Practice_RouteWeaver_detailpage_emerald.png
 
 
-2026-12-04 08:00
+**2026-12-04 08:00**
 
-Refinement: Header and brand-logo is not same, so I got some reference from detailpage’s(“
-￼
-“) @ UI_Practice_RouteWeaver_head_reference_for_detailpage.png
-
+**Refinement:** Header and brand-logo is not same, so I got some reference from detailpage’s @ UI_Practice_RouteWeaver_head_reference_for_detailpage.png
 And refine the main page and list page.
 
-For Po(Purchase Order (발주서)):
+**For Po(Purchase Order (발주서)):**
 1. [refined]_UI_Practice_RouteWeaver_mainpage_final.png
 2. [refined]_UI_Practice_RouteWeaver_listpage_emerald.png
 
+**2026-12-04 08:00**
 
-2026-12-04 08:00
+**Figma_Prototype**
 
-Figma_Prototype
-
-Input prompt: 
+**Input prompt:**
   “I have 메인 페이지, 목록 페이지, 상세 페이지. that is for 서비스 이름: 루트위버 (RouteWeaver) 한 줄 소개: 여행지 추천 웹 서비스. - 수많은 검색 결과와 리뷰의 홍수 속에서 길을 잃은 여행자에게, 사용자의 현재 감정·동행자·예산·선호 템포를 분석해 ‘하나의 서사가 있는 완벽한 맞춤 동선(결정의 해방)’을 5초 만에 엮어주는(Weave) 초개인화 AI 트래블 컨시어지 웹 서비스.
   I have to do 실제 작동하는 프로토타입 제작; 생성된 이미지를 배치하여 화면 흐름을 구성한 프로젝트 링크, 클릭 가능한 영역(Hotspot) 또는 화면 전환 흐름 표시.”
 
-AI(Figma): 현재 앱은 빈 Vite 화면이라 기존 제약 없이 브랜드 경험을 설계할 수 있습니다. 메인은 감정 기반 추천 입력, 목록은 AI가 엮은 3개 동선 비교, 상세는 시간대별 여정과 예약 정보로 구성하고, 생성 이미지는 로컬 자산으로 저장해 만료 없이 사용하겠습니다.
+**AI(Figma):** 현재 앱은 빈 Vite 화면이라 기존 제약 없이 브랜드 경험을 설계할 수 있습니다. 메인은 감정 기반 추천 입력, 목록은 AI가 엮은 3개 동선 비교, 상세는 시간대별 여정과 예약 정보로 구성하고, 생성 이미지는 로컬 자산으로 저장해 만료 없이 사용하겠습니다.
 
-(Steering) I gave my 3 images to Figma AI.
+**(Steering)** I gave my 3 images to Figma AI.
 
-  AI(Figma): 제공해주신 3개 화면을 기준 디자인으로 삼아 구현 방향을 맞추겠습니다. 디자인-투-코드 지침을 적용한 뒤 첨부 이미지를 원본으로 가져와 레이아웃, 색상, 컴포넌트 구조와 클릭 흐름을 최대한 충실하게 재현하겠습니다.
+**AI(Figma):** 제공해주신 3개 화면을 기준 디자인으로 삼아 구현 방향을 맞추겠습니다. 디자인-투-코드 지침을 적용한 뒤 첨부 이미지를 원본으로 가져와 레이아웃, 색상, 컴포넌트 구조와 클릭 흐름을 최대한 충실하게 재현하겠습니다.
 
-  AI(Figma): 첨부 파일은 Figma 노드가 아닌 1024×1024 래스터 화면이어서 디자인 컨텍스트 API를 직접 추출할 수는 없었습니다. 대신 원본 화면을 시각 기준으로 사용하고, 스크린샷 자체를 배경으로 붙이지 않고 반응형 React 컴포넌트로 다시 구성하겠습니다.
+**AI(Figma):** 첨부 파일은 Figma 노드가 아닌 1024×1024 래스터 화면이어서 디자인 컨텍스트 API를 직접 추출할 수는 없었습니다. 대신 원본 화면을 시각 기준으로 사용하고, 스크린샷 자체를 배경으로 붙이지 않고 반응형 React 컴포넌트로 다시 구성하겠습니다.
 
-  AI(Figma): 세 화면과 주요 상호작용을 모두 연결했습니다. 이제 타입·빌드 오류를 확인하고, 문제가 있으면 범위 내에서 바로 수정한 뒤 자동 버전을 남기겠습니다.
+**AI(Figma):** 세 화면과 주요 상호작용을 모두 연결했습니다. 이제 타입·빌드 오류를 확인하고, 문제가 있으면 범위 내에서 바로 수정한 뒤 자동 버전을 남기겠습니다.
 
-  AI(Figma):
+**AI(Figma):**
 
 루트위버 프로토타입 완성
 제공된 디자인을 바탕으로 다음 3개 화면을 구현했습니다.
@@ -285,21 +275,22 @@ pnpm build 성공
 프로덕션 빌드 오류 없음
 
 
-Figma Final Link:
+**Figma Final Link:**
 
 https://www.figma.com/make/gJGvNBexPg1UcNOK3FpzDW/%EC%97%AC%ED%96%89-%EB%8F%99%EC%84%A0-%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85?code-node-id=0-6&p=f&t=jG95lERIBcl0wtTa-0&fullscreen=1
 
-클릭 가능한 영역(Hotspot) 또는 화면 전환 흐름: if you put your mouse to Hotspot, mouse pointer would be changed.
+** 클릭 가능한 영역(Hotspot) 또는 화면 전환 흐름:** if you put your mouse to Hotspot, mouse pointer would be changed.
 
 
-2026_12_4 8:30
- Refinement for details: Tool Canvas in sigma
+**2026_12_4 8:30**
+**Refinement for details:** Tool Canvas in sigma
 
-Input: 생성된 이미지의 시각적 무결성을 확보하기 위해 다단계 후처리 파이프라인을 구축한다. 초기 생성 단계에서 발생한 텍스트 깨짐 현상과 부자연스러운 객체는 인페인팅(Inpainting) 기법을 통해 국소적으로 복원하며, 프레임 확장이 요구될 경우 아웃페인팅(Outpainting) 알고리즘을 적용한다. 최종적으로 출력물의 품질 향상을 위해 딥러닝 기반 업스케일링(Upscaling)을 수행하여 고해상도 결과물을 도출한다.
+**Input:** 생성된 이미지의 시각적 무결성을 확보하기 위해 다단계 후처리 파이프라인을 구축한다. 초기 생성 단계에서 발생한 텍스트 깨짐 현상과 부자연스러운 객체는 인페인팅(Inpainting) 기법을 통해 국소적으로 복원하며, 프레임 확장이 요구될 경우 아웃페인팅(Outpainting) 알고리즘을 적용한다. 최종적으로 출력물의 품질 향상을 위해 딥러닝 기반 업스케일링(Upscaling)을 수행하여 고해상도 결과물을 도출한다.
 
-AI: 선택된 code layer에 인페인팅 → 필요 시 아웃페인팅 → 업스케일링 순서의 후처리 파이프라인을 구현하고 있습니다.  — but AI credit exhausted.
+**AI:** 선택된 code layer에 인페인팅 → 필요 시 아웃페인팅 → 업스케일링 순서의 후처리 파이프라인을 구현하고 있습니다. 
 
+— but AI credit exhausted.
 
-Reflection: 첨부 파일 Figma 노드가 아닌 1024×1024 래스터 화면이어서 디자인 컨텍스트 API를 직접 추출할 수는 없었습니다. 대신 원본 화면을 시각 기준으로 사용하고, 스크린샷 자체를 배경으로 붙이지 않고 반응형 React 컴포넌트로 다시 구성. - Logo missmatch.
+**Reflection:** 첨부 파일 Figma 노드가 아닌 1024×1024 래스터 화면이어서 디자인 컨텍스트 API를 직접 추출할 수는 없었습니다. 대신 원본 화면을 시각 기준으로 사용하고, 스크린샷 자체를 배경으로 붙이지 않고 반응형 React 컴포넌트로 다시 구성. - Logo missmatch.
 
-
+- finish -
