@@ -46,6 +46,8 @@
   * 후속 노드인 `AI Agent`, `Append Audit Log`, `Gmail`이 실행되지 않았으며, **감사로그 시트 중복 기록(기존 2건 유지)과 중복 메일 발송이 전혀 발생하지 않음을 확인**했습니다.
 
 ---
+**workflow_duplication_check**
+![workflow_duplication_check](./images/workflow_duplication_check.png)
 
 ## 4. 서비스 무료 한도 기준 월간 처리 가능 횟수 산정
 
@@ -75,3 +77,9 @@
    * 최대 3회 재시도 설정과 `Notify Failure` 연결 구조는 워크플로우 그래프 상에서 확인했으나, 의도적인 오류를 발생시켜 실제 실패 알림 메일이 `soodong****@gmail.com`으로 수신되는지까지는 테스트하지 않았습니다.
 3. **정당한 동일 질문 재문의 차단 한계:**
    * 중복 판별 기준이 `(이메일 + 질문 원문)`의 단순 텍스트 일치로 설정되어 있어, 동일 사용자가 시차를 두고 같은 질문을 정당하게 다시 문의하는 경우에도 별도 알림 없이 건너뛰는 구조적 한계가 있습니다.
+  
+## Log
+**Log1**
+![Agent_dupli_checking_1]./images/Agent_dupli_checking_1.png)
+**Log2**
+![Agent_dupli_checking_2](./images/Agent_dupli_checking_2.png)
