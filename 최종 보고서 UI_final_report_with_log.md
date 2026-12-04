@@ -293,4 +293,4 @@ https://www.figma.com/make/gJGvNBexPg1UcNOK3FpzDW/%EC%97%AC%ED%96%89-%EB%8F%99%E
 
 **Reflection:** 첨부 파일 Figma 노드가 아닌 1024×1024 래스터 화면이어서 디자인 컨텍스트 API를 직접 추출할 수는 없었습니다. 대신 원본 화면을 시각 기준으로 사용하고, 스크린샷 자체를 배경으로 붙이지 않고 반응형 React 컴포넌트로 다시 구성. - Logo missmatch.
 
-- finish -
+the end
