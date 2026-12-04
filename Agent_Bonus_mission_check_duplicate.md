@@ -83,4 +83,4 @@
 **Log1**
 ![Agent_dupli_checking_1](./images/Agent_dupli_checking_1.png)
 **Log2**
-![Agent_dupli_checking_2](./images/Agent_dupli_checking_2.png)
+![Agent_dupli_checking_2](./images/Agent_dupli_checking_22.png)
