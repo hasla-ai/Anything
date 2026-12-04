@@ -1,7 +1,3 @@
-## [최종 보고서] AI 기반 UI/UX 디자인 시안 제작 및 프로토타이핑 워크플로우
-
-## [Abstract] 
-
 # 루트위버 (RouteWeaver) — AI 기반 초개인화 트래블 컨시어지 웹 UI/UX 시안
 
 > **"결정의 해방(Liberation from Decision Fatigue)"**  
@@ -31,6 +27,8 @@
     ├── UI_Practice_RouteWeaver_detailpage_emerald.png            # 화면 3: 상세 페이지 (서사형 타임라인 및 동선 상세)
     └── UI_Practice_RouteWeaver_head_reference_for_detailpage.png # 화면 간 일관성 유지를 위한 헤더/로고 레퍼런스
 ```
+
+# [최종 보고서] AI 기반 UI/UX 디자인 시안 제작 및 프로토타이핑 워크플로우
 
 ## 1. 프로젝트 개요 및 서비스 정체성 (Service Identity)
 
