@@ -19,19 +19,21 @@
 ## 2. 도구별 구현 과정 요약
 
 ### 2.1 n8n 구현 과정 요약 (최종 채택 및 라이브 실행 완료)
-
+**n8n_workflow**
 ![n8n_workflow](./images/n8n_workflow.png)
 
 1. **지식베이스(RAG) 및 트리거 구성:** `Google Sheets Trigger`로 신규 행을 감지하고, `AI Agent` 노드에 `OpenAI Chat Model`과 `In-Memory Vector Store`(Embeddings 연결)를 결합하여 (주)알파테크 사내 규정(제1~3조)을 벡터 임베딩 형태로 적재했습니다.
 2. **데이터 정제 및 로그 기록:** AI가 출력한 응답을 JSON 구조(`category`, `has_evidence`, `is_safe_to_auto_reply`, `summary`, `answer`, `reason`)로 파싱한 뒤 `Append Audit Log` 노드를 통해 `감사로그` 시트에 기록했습니다.
 3. **조건 분기 및 실행 검증:** `If` 노드에서 `is_safe_to_auto_reply` 값을 기준으로 분기하여, 실행 10번(연차 휴가 일반 문의 → 제1조 인용 자동 답변 메일 발송)과 실행 11번(소스코드 외부 AI 업로드 컴플라이언스 문의 → 제2조 제2항 근거 담당자 에스컬레이션 메일 발송) 모두 라이브 실행에 성공했습니다.
 
-
 ### 2.2 Make 구현 과정 요약 (비교 구현 및 실행 한계 검증)
 1. **시나리오 구성:** `Google Sheets(Watch New Rows)` 트리거 이후 `Google Drive` 파일 검색 → `Google Docs` 본문 조회 → `Array Aggregator` 문서 결합 → `Make AI Toolkit` 분석 → `Google Sheets(감사로그)` 기록 → `Router(If-Else)` 분기 순으로 시나리오(Version 10)를 구축했습니다.
 2. **구현 중 발생한 기술적 제약 및 수정:**
    * **인증(OAuth) 제약:** 개인 `@gmail.com` 계정으로 기본 Gmail 및 SMTP 모듈 연결 시 구글의 `Restricted Scope` 보안 정책 제한 오류가 발생하여, 일반 문의 처리 경로를 `답변완료` 시트 기록 방식으로 전환했습니다.
    * **문서 검색 방식의 한계:** 초기 실행 시 `Google Drive` 검색 모듈이 규정 문서가 아닌 문의용 스프레드시트 자체를 반환해 변환 오류가 발생했습니다. 검색 필터를 `Google Docs` 문서만 찾도록 수정한 재실행(Version 10)에서는, 질문 전체 문장(*"입사한 지 2개월 차인데 연차 휴가를 며칠까지 쓸 수 있나요?"*)을 키워드 검색어로 넣자 문서 본문(*"연차 유급휴가는 입사일로부터 1개월 개근 시..."*)과 정확히 일치하지 않아 검색 결과가 `0건`으로 반환되는 한계를 확인했습니다.
+  
+**Make_RAG Error**
+![Make RAG Error](./images/Make_workflow_error_in_RAG_system.png)
 
 ---
 
