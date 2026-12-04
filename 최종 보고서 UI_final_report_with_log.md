@@ -30,7 +30,7 @@
     ├── [refined]_UI_Practice_RouteWeaver_listpage_emerald.png    # 화면 2: 목록 페이지 (에메랄드 톤앤매너 및 헤더 보정 완료)
     ├── UI_Practice_RouteWeaver_detailpage_emerald.png            # 화면 3: 상세 페이지 (서사형 타임라인 및 동선 상세)
     └── UI_Practice_RouteWeaver_head_reference_for_detailpage.png # 화면 간 일관성 유지를 위한 헤더/로고 레퍼런스
-
+```
 
 ## 1. 프로젝트 개요 및 서비스 정체성 (Service Identity)
 
