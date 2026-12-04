@@ -23,7 +23,7 @@
 ## 📂 최종 산출물 및 폴더 구조
 ```text
 .
-├── UI_final_report_with_log.md
+├── 최종 보고서 UI_final_report_with_log.md
 ├── 코랩세션리포트.md -> coming soon
 ├── images/
     ├── [refined]_UI_Practice_RouteWeaver_mainpage_final.png      # 화면 1: 메인 페이지 (헤더/로고 일관성 보정 완료)
