@@ -40,9 +40,6 @@
 * **지식베이스(RAG):** n8n 내장 `In-Memory Vector Store` (`(주)알파테크 사내 온보딩 및 컴플라이언스 규정 v1.0` 적재)
 * **알림 및 회신 채널:** Gmail (`hr****@gmail.com` 계정 OAuth 연동)
 
-**[(주)알파테크`의 테스트 규정 문서(v1.0)]**
-![AlphaTech_Compliance_code_book_v_1_0](./images/AlphaTech_Compliance_code_book_v_1_0.png)
-
 ---
 
 ## 4. 워크플로우 설계 구조 (트리거 · 액션 · 조건 분기)
@@ -73,6 +70,8 @@
 ```
 ![n8n_workflow](./images/n8n_workflow.png)
 
+**[(주)알파테크`의 테스트 규정 문서(v1.0)]**
+![AlphaTech_Compliance_code_book_v_1_0](./images/AlphaTech_Compliance_code_book_v_1_0.png)
 ### 4.2 단계별 상세 명세 및 분기 기준
 
 | 구분 | 노드명 | 수행 역할 및 상세 설정 |
