@@ -279,7 +279,7 @@ pnpm build 성공
 
 https://www.figma.com/make/gJGvNBexPg1UcNOK3FpzDW/%EC%97%AC%ED%96%89-%EB%8F%99%EC%84%A0-%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85?code-node-id=0-6&p=f&t=jG95lERIBcl0wtTa-0&fullscreen=1
 
-** 클릭 가능한 영역(Hotspot) 또는 화면 전환 흐름:** if you put your mouse to Hotspot, mouse pointer would be changed.
+**클릭 가능한 영역(Hotspot) 또는 화면 전환 흐름:** if you put your mouse to Hotspot, mouse pointer would be changed.
 
 
 **2026_12_4 8:30**
