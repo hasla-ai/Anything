@@ -19,9 +19,13 @@
 ## 2. 도구별 구현 과정 요약
 
 ### 2.1 n8n 구현 과정 요약 (최종 채택 및 라이브 실행 완료)
+
+![n8n_workflow](./images/n8n_workflow.png)
+
 1. **지식베이스(RAG) 및 트리거 구성:** `Google Sheets Trigger`로 신규 행을 감지하고, `AI Agent` 노드에 `OpenAI Chat Model`과 `In-Memory Vector Store`(Embeddings 연결)를 결합하여 (주)알파테크 사내 규정(제1~3조)을 벡터 임베딩 형태로 적재했습니다.
 2. **데이터 정제 및 로그 기록:** AI가 출력한 응답을 JSON 구조(`category`, `has_evidence`, `is_safe_to_auto_reply`, `summary`, `answer`, `reason`)로 파싱한 뒤 `Append Audit Log` 노드를 통해 `감사로그` 시트에 기록했습니다.
 3. **조건 분기 및 실행 검증:** `If` 노드에서 `is_safe_to_auto_reply` 값을 기준으로 분기하여, 실행 10번(연차 휴가 일반 문의 → 제1조 인용 자동 답변 메일 발송)과 실행 11번(소스코드 외부 AI 업로드 컴플라이언스 문의 → 제2조 제2항 근거 담당자 에스컬레이션 메일 발송) 모두 라이브 실행에 성공했습니다.
+
 
 ### 2.2 Make 구현 과정 요약 (비교 구현 및 실행 한계 검증)
 1. **시나리오 구성:** `Google Sheets(Watch New Rows)` 트리거 이후 `Google Drive` 파일 검색 → `Google Docs` 본문 조회 → `Array Aggregator` 문서 결합 → `Make AI Toolkit` 분석 → `Google Sheets(감사로그)` 기록 → `Router(If-Else)` 분기 순으로 시나리오(Version 10)를 구축했습니다.
@@ -76,9 +80,5 @@
    * 개발 지식이 없는 현업 담당자가 시각적인 화면을 보며 단시간에 프로토타입을 만들고 유지보수해야 할 때 강점을 발휘합니다.
 
 ---
-
-## [부록] 제출 전 화면 캡처 체크리스트
-* [ ] **n8n 구성 화면:** 전체 노드 연결 Canvas 및 AI Agent + Vector Store 설정 화면
-* [ ] **n8n 실행 결과:** 실행 10번(일반 문의 자동 답변 발송) 및 실행 11번(컴플라이언스 에스컬레이션 발송) 성공 로그, 수신된 Gmail 화면(이메일 주소 마스킹 필수)
 * [ ] **Make 구성 화면:** Version 10 전체 시나리오 Canvas (Google Sheets → Drive/Docs → Aggregator → Make AI → Router 구조)
 * [ ] **Make 실행 결과:** 실행 1회차(문서 유형 변환 오류) 및 실행 2회차(자연어 키워드 불일치로 인한 검색 결과 0건 반환) 디버깅 캡처
