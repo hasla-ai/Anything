@@ -23,7 +23,7 @@
 | **3. AI 비정형 응답 정제(Code 노드)** | 무료/셀프호스팅 환경에서도 `Code(JavaScript)` 노드를 제한 없이 추가해 AI의 JSON 응답을 정제 가능 | 무료 요금제에서 커스텀 코드 실행 모듈이 제한되어 텍스트 파싱 예외 처리에 제약이 있음 | 생성형 AI의 출력 형식 오류를 코드로 방어하여 워크플로우 중단 위험을 제거함 |
 
 **n8n_audit_log_general_compliance**
-![n8n_result_email_HR_escalation](./images/n8n_auidit_log_general_compliance.png)
+![n8n_audit_log_general_compliance](./images/n8n_auidit_log_general_compliance.png)
 
 **n8n_result_email_HR_escalation**
 ![n8n_result_email_HR_escalation](./images/n8n_result_email_HR_escalation.png)
