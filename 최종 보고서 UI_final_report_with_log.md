@@ -20,7 +20,7 @@
 ```text
 .
 ├── 최종 보고서 UI_final_report_with_log.md
-├── 코랩세션리포트.md -> coming soon
+├── UI_코랩세션리포트.md -> coming soon
 ├── images/
     ├── [refined]_UI_Practice_RouteWeaver_mainpage_final.png      # 화면 1: 메인 페이지 (헤더/로고 일관성 보정 완료)
     ├── [refined]_UI_Practice_RouteWeaver_listpage_emerald.png    # 화면 2: 목록 페이지 (에메랄드 톤앤매너 및 헤더 보정 완료)
