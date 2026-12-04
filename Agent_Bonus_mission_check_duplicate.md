@@ -46,7 +46,8 @@
   * 후속 노드인 `AI Agent`, `Append Audit Log`, `Gmail`이 실행되지 않았으며, **감사로그 시트 중복 기록(기존 2건 유지)과 중복 메일 발송이 전혀 발생하지 않음을 확인**했습니다.
 
 ---
-**workflow_duplication_check**
+
+**workflow_duplication_check(after)**
 ![workflow_duplication_check](./images/Agent_bonus_workflow_duplication_check.png)
 
 ## 4. 서비스 무료 한도 기준 월간 처리 가능 횟수 산정
