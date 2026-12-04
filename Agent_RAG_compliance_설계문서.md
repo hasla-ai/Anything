@@ -10,9 +10,6 @@
 
 * **데이터 보안 및 개인정보 처리 원칙:**  
   실제 기업 데이터 및 개인정보를 사용하지 않기 위해 가상 기업 `(주)알파테크`의 테스트 규정 문서(v1.0)와 더미(Dummy) 질문 데이터를 사용하였으며, 모든 캡처 이미지에서 API 키, 인증 토큰 및 계정 이메일 일부(`hr****@gmail.com`)를 마스킹 처리했습니다.
-**[(주)알파테크`의 테스트 규정 문서(v1.0)]**
-![AlphaTech_Compliance_code_book_v_1_0](./images/AlphaTech_Compliance_code_book_v_1_0.png)
-
 ---
 
 ## 2. 최종 도구 선정 이유 및 비교 근거 (n8n 선정)
@@ -26,7 +23,7 @@
 | **3. AI 비정형 응답 정제(Code 노드)** | 무료/셀프호스팅 환경에서도 `Code(JavaScript)` 노드를 제한 없이 추가해 AI의 JSON 응답을 정제 가능 | 무료 요금제에서 커스텀 코드 실행 모듈이 제한되어 텍스트 파싱 예외 처리에 제약이 있음 | 생성형 AI의 출력 형식 오류를 코드로 방어하여 워크플로우 중단 위험을 제거함 |
 
 **n8n_audit_log_general_compliance**
-![n8n_auidit_log_general_compliance](./images/n8n_auidit_log_general_compliance .png)
+![n8n_result_email_HR_escalation](./images/n8n_auidit_log_general_compliance.png)
 
 **n8n_result_email_HR_escalation**
 ![n8n_result_email_HR_escalation](./images/n8n_result_email_HR_escalation.png)
@@ -42,6 +39,9 @@
 * **생성형 AI 및 임베딩 모델:** OpenAI API (`gpt-4o-mini` / `text-embedding-3-small`, API 키 별표 마스킹 처리)
 * **지식베이스(RAG):** n8n 내장 `In-Memory Vector Store` (`(주)알파테크 사내 온보딩 및 컴플라이언스 규정 v1.0` 적재)
 * **알림 및 회신 채널:** Gmail (`hr****@gmail.com` 계정 OAuth 연동)
+
+**[(주)알파테크`의 테스트 규정 문서(v1.0)]**
+![AlphaTech_Compliance_code_book_v_1_0](./images/AlphaTech_Compliance_code_book_v_1_0.png)
 
 ---
 
